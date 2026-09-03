@@ -1,0 +1,10 @@
+{
+  "name": "Aegis AI",
+  "forwardPorts": [8000],
+  "portsAttributes": {
+    "8000": {
+      "label": "Aegis Backend API",
+      "protocol": "http"
+    }
+  }
+}
